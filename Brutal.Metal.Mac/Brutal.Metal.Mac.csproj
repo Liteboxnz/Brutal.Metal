@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>Brutal.Metal.Mac</AssemblyName>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Brutal.MetalApi</RootNamespace>
+    <IsPackable>true</IsPackable>
+    <Version>0.1.0-preview.1</Version>
+    <Authors>Liteboxnz</Authors>
+    <PackageId>LiteboxNZ.Brutal.Metal.Mac</PackageId>
+    <Description>Mac-only Metal renderer. The window comes from Ahwoo.BRUTAL.Glfw. Metal.framework and Cocoa calls are stubs until they are filled in on a Mac.</Description>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryUrl>https://github.com/Liteboxnz/BRUTAL</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Ahwoo.BRUTAL.Glfw" Version="2026.10.5" />
+    <PackageReference Include="Ahwoo.BRUTAL.Numerics" Version="2026.10.2" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+</Project>
